@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Caça-Palavras</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Caça-Palavras</h1>
+
+    <p>Encontre todas as palavras escondidas!</p>
+
+    <h3>Palavras:</h3>
+
+    <ul id="lista-palavras">
+        <li>AMOR</li>
+        <li>AFETO</li>
+        <li>ACOLHE</li>
+        <li>VIDA</li>
+    </ul>
+
+    <div id="tabuleiro"></div>
+
+    <p id="pontuacao">Pontuação: 0</p>
+
+    <button onclick="reiniciarJogo()">
+        Reiniciar jogo
+    </button>
+
+    <script src="script.js"></script>
+
+    <section id="JogoForca">
+        <h2>Jogo da Forca</h2>
+        <p id="dicaForca"></p>
+        <h3 id="palavraForca"></h3>
+        <p id="tentativasForca"></p>
+        <input type="text" id="letraForca" maxlength="1">
+        <button id="verificarForca">Verificar</button>
+        <p id="mensagemForca"></p>
+        <button id="reiniciarForca">Jogar novamente</button>
+    </section>
+
+
+
+<script src="forca.js"></script>
+</body>
+</html>

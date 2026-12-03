@@ -1,0 +1,18 @@
+.azul{
+    width: 150px;
+    height: 100px;
+    background-color: #00bfff;
+    border-radius: 10%;
+}
+.vermelho{
+    width: 150px;
+    height: 100px;
+    background-color: #dc143c;
+    border-radius: 10%;
+}
+.laranja{
+    width: 150px;
+    height: 100px;
+    background-color: #FF7F00;
+    border-radius: 10%;
+}

@@ -1,0 +1,82 @@
+
+body {
+    font-family: Arial;
+    text-align: center;
+    background-color: #f0f0f0;
+}
+
+h1 {
+    color: purple;
+}
+
+#tabuleiro {
+    display: grid;
+    grid-template-columns: repeat(6, 45px);
+    gap: 5px;
+    justify-content: center;
+    margin: 20px;
+}
+
+.letra {
+    width: 45px;
+    height: 45px;
+    background-color: white;
+    border: 1px solid black;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.selecionada {
+    background-color: yellow;
+}
+
+.encontrada {
+    background-color: lightgreen;
+}
+
+button {
+    padding: 10px;
+    cursor: pointer;
+}
+#JogoForca {
+    background-color: white;
+    border-radius: 15px;
+    padding: 25px;
+    margin: 30px auto;
+    max-width: 450px;
+    border: 2px solid purple;
+}
+
+#JogoForca h2 {
+    color: purple;
+}
+
+#palavraForca {
+    font-size: 30px;
+    letter-spacing: 5px;
+}
+
+#letraForca {
+    width: 50px;
+    padding: 10px;
+    font-size: 20px;
+    text-align: center;
+    border: 1px solid purple;
+    border-radius: 5px;
+}
+
+#JogoForca button {
+    background-color: purple;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+}
+
+#JogoForca button:disabled {
+    background-color: gray;
+}
+
+#mensagemForca {
+    font-weight: bold;
+}
